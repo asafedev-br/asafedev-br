@@ -48,6 +48,7 @@ Open to remote collaborations and international opportunities.
 | [mathquiz](https://github.com/asafedev-br/mathquiz) | Team math quiz game for classrooms, timer and manual modes. [Live](https://asafedev-br.github.io/mathquiz/) |
 | [geometry-study-site](https://github.com/asafedev-br/geometry-study-site) | Plane and solid geometry study site with interactive 3D solids (Three.js). [Live](https://asafedev-br.github.io/geometry-study-site/) |
 | [enem-math-questions](https://github.com/asafedev-br/enem-math-questions) | 58 ENEM math questions (2021-2025) by year and topic, JSON data. [Live](https://asafedev-br.github.io/enem-math-questions/) |
+| [sociology-question-bank](https://github.com/asafedev-br/sociology-question-bank) | 361 sociology questions from Brazilian exams, student quiz and teacher test builder (PDF/DOCX). [Live](https://asafedev-br.github.io/sociology-question-bank/) |
 | [quiz-historia](https://github.com/asafedev-br/quiz-historia) | World War I interactive quiz, single HTML file. [Live](https://asafedev-br.github.io/quiz-historia/) |
 
 > More projects are being published. Client work is kept private unless the client authorizes it.
