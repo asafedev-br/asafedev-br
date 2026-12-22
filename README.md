@@ -42,16 +42,13 @@ Open to remote collaborations and international opportunities.
 ## 📌 Featured projects
 | Project | Description |
 |---|---|
-| [asafedev-site](https://github.com/asafedev-br/asafedev-site) | Portfolio site: zero dependencies, strict CSP, technical SEO. [Live](https://asafeweb.com.br) |
-| [de0-vhdl-lab](https://github.com/asafedev-br/de0-vhdl-lab) | Terasic DE0 FPGA board in the browser with a custom VHDL simulator and 3D board (Three.js). [Live](https://asafedev-br.github.io/de0-vhdl-lab/) |
-| [dubbing-ai](https://github.com/asafedev-br/dubbing-ai) | Offline desktop app that dubs videos: local translation, neural TTS and FFmpeg mixing (Electron). |
-| [mathquiz](https://github.com/asafedev-br/mathquiz) | Team math quiz game for classrooms, timer and manual modes. [Live](https://asafedev-br.github.io/mathquiz/) |
-| [geometry-study-site](https://github.com/asafedev-br/geometry-study-site) | Plane and solid geometry study site with interactive 3D solids (Three.js). [Live](https://asafedev-br.github.io/geometry-study-site/) |
-| [enem-math-questions](https://github.com/asafedev-br/enem-math-questions) | 58 ENEM math questions (2021-2025) by year and topic, JSON data. [Live](https://asafedev-br.github.io/enem-math-questions/) |
-| [sociology-question-bank](https://github.com/asafedev-br/sociology-question-bank) | 361 sociology questions from Brazilian exams, student quiz and teacher test builder (PDF/DOCX). [Live](https://asafedev-br.github.io/sociology-question-bank/) |
-| [quiz-historia](https://github.com/asafedev-br/quiz-historia) | World War I interactive quiz, single HTML file. [Live](https://asafedev-br.github.io/quiz-historia/) |
+| [circuit-os](https://github.com/asafedev-br/circuit-os) | Circuit simulator in the browser with its own TypeScript solver, plain-language fault diagnosis and a 3D FPGA board running VHDL. [Live](https://asafedev-br.github.io/circuit-os/) |
+| [nexus](https://github.com/asafedev-br/nexus) | PC monitor that learns what is normal on your machine and warns when something drifts (Python, Windows app). [Demo](https://asafedev-br.github.io/nexus/) |
+| [reliquia](https://github.com/asafedev-br/reliquia) | Interactive visual piece: collectible cards in the browser. [Live](https://asafedev-br.github.io/reliquia/) |
 
-> More projects are being published. Client work is kept private unless the client authorizes it.
+**Other projects:** [vitral](https://github.com/asafedev-br/vitral) · [mercurio](https://github.com/asafedev-br/mercurio) · [dubbing-ai](https://github.com/asafedev-br/dubbing-ai) · [de0-vhdl-lab](https://github.com/asafedev-br/de0-vhdl-lab) · [asafedev-site](https://github.com/asafedev-br/asafedev-site)
+
+> Client work is kept private unless the client authorizes it.
 
 ## 📫 Contact
 Open to freelance projects and remote opportunities: **work.asafe@gmail.com**
