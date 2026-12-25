@@ -44,6 +44,7 @@ Open to remote collaborations and international opportunities.
 |---|---|
 | [circuit-os](https://github.com/asafedev-br/circuit-os) | Circuit simulator in the browser with its own TypeScript solver, plain-language fault diagnosis and a 3D FPGA board running VHDL. [Live](https://asafedev-br.github.io/circuit-os/) |
 | [nexus](https://github.com/asafedev-br/nexus) | PC monitor that learns what is normal on your machine and warns when something drifts (Python, Windows app). [Download](https://github.com/asafedev-br/nexus/releases/latest) |
+| [frames](https://github.com/asafedev-br/frames) | Free, open source reader for comics, manga and webtoons on Android, Windows and Linux (Flutter). [Download](https://github.com/asafedev-br/frames/releases/latest) |
 | [abissal](https://github.com/asafedev-br/abissal) | Interactive deep sea scene in the browser: bioluminescent creatures that react to you. [Live](https://asafedev-br.github.io/abissal/) |
 
 **Other projects:** [reliquia](https://github.com/asafedev-br/reliquia) · [vitral](https://github.com/asafedev-br/vitral) · [mercurio](https://github.com/asafedev-br/mercurio) · [dubbing-ai](https://github.com/asafedev-br/dubbing-ai) · [de0-vhdl-lab](https://github.com/asafedev-br/de0-vhdl-lab) · [asafedev-site](https://github.com/asafedev-br/asafedev-site)
